@@ -1,0 +1,138 @@
+/* --- Experience Layout --- */
+.exec-experience {
+  width: 100%;
+  background-color: #fdfaf5;
+  padding: 2rem 0;
+}
+
+.experience-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+
+.experience-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.experience-block {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 50px;
+  position: relative;
+}
+
+.job-brand-panel {
+  position: sticky;
+  top: 2rem;
+}
+
+.job-year-tag {
+  display: block;
+  font-family: serif;
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #c5a37d;
+}
+
+.job-company-title {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #1a1c2c;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.accent-bar {
+  width: 40px;
+  height: 4px;
+  background-color: #1a1c2c;
+  margin-top: 1.5rem;
+}
+
+.job-role-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1c2c;
+  margin-bottom: 1rem;
+}
+
+.impact-label {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1c2c;
+}
+
+/* --- Projects Accordion Styling --- */
+.projects-addendum {
+  margin-top: 0;
+}
+
+.projects-title-label {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1c2c;
+  margin-bottom: 1.5rem;
+}
+
+.projects-accordion-list {
+  border-left: 2px solid #1a1c2c;
+}
+
+.project-accordion-item {
+  border-bottom: 1px solid #eee;
+  overflow: hidden;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 1rem;
+  cursor: pointer;
+  background: transparent;
+  transition: background 0.2s ease;
+}
+
+.project-header:hover {
+  background: rgba(209, 107, 155, 0.05);
+}
+
+.project-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1c2c;
+}
+
+.chevron {
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #333;
+  border-bottom: 2px solid #333;
+  transform: rotate(45deg);
+  transition: transform 0.3s ease;
+}
+
+/* Animation Logic */
+.project-accordion-item.active .chevron {
+  transform: rotate(-135deg);
+}
+
+.project-body {
+  max-height: 0;
+  opacity: 0;
+  padding: 0 1rem;
+  transition: all 0.3s ease-in-out;
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.project-accordion-item.active .project-body {
+  max-height: 500px; /* High value to allow content to grow */
+  opacity: 1;
+  padding: 10px 1rem 20px;
+}
