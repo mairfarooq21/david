@@ -3,6 +3,7 @@ import { resumeData } from '../data/resumeData';
 import Header from '../components/Header';
 import Profile from '../components/Profile';
 import Experience from '../components/Experience'; // Ensure this import is active
+import Footer from '../components/Footer';
 
 const SoftwareDeveloper = () => {
   // Pulling the specific developer dataset
@@ -30,6 +31,7 @@ const SoftwareDeveloper = () => {
         text={data.profile} 
         achievements={data.achievements || []} 
         competencies={data.competencies || []} 
+        interests={data.interests || []}
       />
 
       {/* 3. Employment History Section - Now Uncomented */}
@@ -37,6 +39,7 @@ const SoftwareDeveloper = () => {
         history={data.history || []} 
         showProjects={true}
       />
+      <Footer />
     </main>
   );
 };

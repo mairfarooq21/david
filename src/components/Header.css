@@ -1,8 +1,8 @@
 .exec-header {
   width: 100%;
-  background-color: #fdfaf5; /* Warm sand background from brochure 1 */
+  background-color: #fff6e8; /* Warm sand background from brochure 1 */
   color: #1a1c2c;
-  padding: 4rem 0;
+  padding: 5rem 0;
   position: relative;
   overflow: hidden;
   border-bottom: 1px solid #e5d1b8;
@@ -11,9 +11,9 @@
 /* The dark navy block inspired by brochure 2 */
 .header-accent-shape {
   position: absolute;
-  top: 0;
+  top: 0px;
   right: 0;
-  width: 38%;
+  width: 35%;
   height: 100%;
   background: #1a1c2c; 
   z-index: 1;
@@ -113,13 +113,13 @@
   text-transform: uppercase;
   letter-spacing: 2px;
   color: #c5a37d;
-  margin-bottom: 1.5rem;
+  margin: 0 0 1.5rem 0;
 }
 
 .contact-links {
   display: flex;
   flex-direction: column;
-  gap: 0.8rem;
+  gap: 5px;
 }
 
 .contact-link {
@@ -138,10 +138,9 @@
 }
 
 .location-tag {
-  margin-top: 1rem;
-  font-size: 0.8rem;
-  color: #c5a37d;
-  font-weight: 600;
+  font-size: 1rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.9);
 }
 
 /* Mobile Adjustments */

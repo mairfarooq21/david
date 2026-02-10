@@ -1,0 +1,132 @@
+.exec-footer {
+  background-color: #1a1c2c; /* Matches your header/sidebar navy */
+  color: #ffffff;
+  padding: 4rem 0 2rem;
+  margin-top: 0; /* Sits right against the sand-colored Experience section */
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  align-items: flex-start;
+  margin-bottom: 4rem;
+}
+
+/* Brand Section */
+.footer-logo {
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0 0 0.5rem 0;
+}
+
+.footer-logo span {
+  color: #c5a37d; /* Bronze accent */
+  font-weight: 300;
+}
+
+.footer-tagline {
+  font-family: serif;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Contact Section */
+.footer-label {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #c5a37d;
+  margin-bottom: 1.2rem;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.contact-links a:hover {
+  color: #c5a37d;
+}
+
+/*.footer-action {
+    justify-self: end;
+}*/
+
+/* Back to Top Button */
+.back-to-top {
+  background: transparent;
+  border: 1px solid rgba(197, 163, 125, 0.4);
+  color: #c5a37d;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.back-to-top:hover {
+  background: #c5a37d;
+  color: #1a1c2c;
+  border-color: #c5a37d;
+}
+
+/* Bottom Meta */
+.footer-bottom {
+  margin-top: 2rem;
+}
+
+.footer-line {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin-bottom: 1.5rem;
+}
+
+.footer-meta {
+  display: flex;
+  justify-content: center;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.design-note {
+  font-family: serif;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+  .footer-contact, .footer-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}

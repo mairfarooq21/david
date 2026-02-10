@@ -3,6 +3,7 @@ import { resumeData } from '../data/resumeData';
 import Header from '../components/Header';
 import Profile from '../components/Profile';
 import Experience from '../components/Experience';
+import Footer from '../components/Footer';
 
 const TeamBuilder = () => {
   // Points to the 'teambuilder' object in your resumeData.js
@@ -23,10 +24,12 @@ const TeamBuilder = () => {
       <Profile 
         text={data.profile} 
         achievements={data.achievements || []} 
-        competencies={data.competencies || []} 
+        competencies={data.competencies || []}
+        interests={data.interests || []} 
       />
       <Experience history={data.history || []}
       showProjects={false} />
+      <Footer />
     </main>
   );
 };
