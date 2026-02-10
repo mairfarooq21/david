@@ -19,7 +19,7 @@
 
 .experience-block {
   display: grid;
-  grid-template-columns: 320px 1fr;
+  grid-template-columns: 1fr 2fr;
   gap: 50px;
   position: relative;
 }
