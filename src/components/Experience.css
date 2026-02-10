@@ -24,10 +24,10 @@
   position: relative;
 }
 
-.job-brand-panel {
+/* .job-brand-panel {
   position: sticky;
   top: 2rem;
-}
+} */
 
 .job-year-tag {
   display: block;
@@ -135,4 +135,14 @@
   max-height: 500px; /* High value to allow content to grow */
   opacity: 1;
   padding: 10px 1rem 20px;
+}
+
+@media (max-width: 760px) {
+  .experience-block {
+    grid-template-columns: 1fr;
+    gap: 0px !important;
+  }
+  .experience-container {
+    padding: 0 24px;
+  }
 }

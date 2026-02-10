@@ -33,19 +33,21 @@
 
 .header-left-panel {
   display: flex;
+  max-width: 750px;
   align-items: center;
-  gap: 3rem;
+  gap: 45px;
   flex: 1;
 }
 
 /* Geometric Image Frame from the Brochure styles */
 
 .profile-img {
-  width: 180px;
+  width: 208px;
   height: auto;
   object-fit: cover;
   position: relative;
   z-index: 2;
+  margin-top: 6px;
 }
 
 .frame-decoration {
@@ -55,28 +57,38 @@
 }
 
 .name {
-  font-size: 50px;
+  font-size: 40px;
   font-weight: 900;
   letter-spacing: -2px;
   margin: 0;
   line-height: 0.9;
   color: #1a1c2c;
   text-transform: uppercase;
+  display: none;
 }
 
 .title-area {
   display: flex;
+  min-height: 148px;
+  /* justify-content: space-between; */
   flex-direction: column;
-  gap: 20px;
-  margin-top: 1rem;
+  gap: 36px;
+  margin-top: 0px;
 }
 
 .role-title {
-  font-size: 1.1rem;
+  /* font-size: 1.1rem;
   font-weight: 600;
-  color: #c5a37d; /* Brochure gold */
+  color: #c5a37d; 
   text-transform: uppercase;
-  letter-spacing: 3px;
+  letter-spacing: 3px; */
+  font-size: 45px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  margin: 0;
+  line-height: 0.9;
+  color: #1a1c2c;
+  text-transform: uppercase;
 }
 
 .icon {
@@ -113,13 +125,13 @@
   text-transform: uppercase;
   letter-spacing: 2px;
   color: #c5a37d;
-  margin: 0 0 1.5rem 0;
+  margin: 0 0 10px 0;
 }
 
 .contact-links {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 5px !important;
 }
 
 .contact-link {
@@ -151,4 +163,28 @@
   .header-left-panel { flex-direction: column; }
   .header-right-panel { color: #1a1c2c; padding: 0; }
   .contact-link { color: #1a1c2c; margin: 0 auto; }
+}
+
+@media (max-width: 760px) {
+  .profile-img {
+    width: 110px;
+  }
+  .header-left-panel {
+    gap: 30px;
+  }
+  .role-title {
+    font-size: 25px;
+  }
+  .title-area {
+    align-items: center;
+  }
+  .header-container {
+    gap: 20px;
+  }
+  .contact-links a {
+    color: #333 !important;
+  }
+  .location-tag {
+    color: #333 !important;
+  }
 }

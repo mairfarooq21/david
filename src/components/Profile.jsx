@@ -3,33 +3,35 @@ import './Profile.css';
 
 const Profile = ({ text, achievements = [], competencies = [], interests = [] }) => {
   
-  // Helper to generate a dynamic conic-gradient string based on array length
-  const generateGradient = (items, colors) => {
+  // New proportional calculation logic
+  const generateProportionalGradient = (items, colors) => {
     if (!items || items.length === 0) return 'transparent';
-    const segmentSize = 100 / items.length;
+    
+    // Calculate total to determine ratios
+    const totalValue = items.reduce((acc, item) => acc + (item.value || 0), 0);
+    let cumulativeValue = 0;
     let gradientParts = [];
     
-    items.forEach((_, i) => {
+    items.forEach((item, i) => {
       const color = colors[i % colors.length];
-      const start = i * segmentSize;
-      const end = (i + 1) * segmentSize;
-      gradientParts.push(`${color} ${start}% ${end}%`);
+      const startPercentage = (cumulativeValue / totalValue) * 100;
+      cumulativeValue += (item.value || 0);
+      const endPercentage = (cumulativeValue / totalValue) * 100;
+      
+      gradientParts.push(`${color} ${startPercentage.toFixed(2)}% ${endPercentage.toFixed(2)}%`);
     });
     
     return `conic-gradient(${gradientParts.join(', ')})`;
   };
 
-  /** * Brand Color Palette Strategy:
-   * We use the two base colors and two lighter tints to provide enough
-   * variety for the pie slices while remaining strictly on-brand.
-   */
+  // Brand Palette using shades of #1a1c2c and #c5a37d
   const brandPalette = [
-    '#1a1c2c', // Deep Navy
+    '#1a1c2c', // Navy
     '#c5a37d', // Bronze
-    'rgba(42, 45, 69, 0.79)', // Lighter Navy tint
-    '#c5a47dc0', // Lighter Bronze tint
-    '#1a1c2c75',
-    '#c5a57d73'
+    '#2a2d45', // Light Navy
+    '#d4ba9a', // Light Bronze
+    '#3d415c', // Subtle Navy
+    '#e5d1b8'  // Subtle Bronze
   ];
 
   return (
@@ -58,7 +60,7 @@ const Profile = ({ text, achievements = [], competencies = [], interests = [] })
                   <div className="donut-box">
                     <div 
                       className="donut-graphic" 
-                      style={{ background: generateGradient(competencies, brandPalette) }}
+                      style={{ background: generateProportionalGradient(competencies, brandPalette) }}
                     >
                       <div className="donut-hole"></div>
                     </div>
@@ -66,7 +68,7 @@ const Profile = ({ text, achievements = [], competencies = [], interests = [] })
                       {competencies.map((skill, i) => (
                         <div key={i} className="mini-label">
                           <span className="dot" style={{backgroundColor: brandPalette[i % brandPalette.length]}}></span>
-                          {skill}
+                          {skill.label}
                         </div>
                       ))}
                     </div>
@@ -79,7 +81,7 @@ const Profile = ({ text, achievements = [], competencies = [], interests = [] })
                   <div className="donut-box">
                     <div 
                       className="donut-graphic" 
-                      style={{ background: generateGradient(interests, brandPalette) }}
+                      style={{ background: generateProportionalGradient(interests, brandPalette) }}
                     >
                       <div className="donut-hole"></div>
                     </div>
@@ -87,7 +89,7 @@ const Profile = ({ text, achievements = [], competencies = [], interests = [] })
                       {interests.map((item, i) => (
                         <div key={i} className="mini-label">
                           <span className="dot" style={{backgroundColor: brandPalette[i % brandPalette.length]}}></span>
-                          {item}
+                          {item.label}
                         </div>
                       ))}
                     </div>

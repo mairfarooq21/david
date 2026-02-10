@@ -113,6 +113,9 @@
 
 /* The Circular Graphic */
 /* Remove the hardcoded backgrounds from the CSS file */
+/* Profile.css remains identical to your current file, 
+   just ensure these specific classes are kept clean: */
+
 .donut-graphic {
   width: 130px;
   height: 130px;
@@ -122,7 +125,18 @@
   justify-content: center;
   box-shadow: 0 10px 25px rgba(0,0,0,0.06);
   flex-shrink: 0;
-  /* background is now set via style={{ background: ... }} in JSX */
+  /* background: set dynamically in JSX */
+}
+
+.mini-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #1a1c2c;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 /* Professional Color Segments */
@@ -141,17 +155,6 @@
   flex-direction: column;
   gap: 0.6rem;
   width: 100%;
-}
-
-.mini-label {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 0.7rem;
-  font-weight: 700;
-  color: #1a1c2c;
-  text-transform: uppercase;
-  letter-spacing: 1px;
 }
 
 .dot {
@@ -207,7 +210,7 @@
 .sidebar-quote {
   margin-top: 3rem;
   padding: 2rem;
-  background-color: #fdfaf5;
+  background-color: #fff6e8;
   border-left: 4px solid #c5a37d;
 }
 

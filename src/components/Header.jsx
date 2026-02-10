@@ -13,10 +13,7 @@ const Header = ({ title }) => {
       
       <div className="header-container">
         <div className="header-left-panel">
-          <div className="image-frame">
-            <img src={ProfileImg2} alt="David Woods" className="profile-img" />
-            <div className="frame-decoration"></div>
-          </div>
+          <img src={ProfileImg2} alt="David Woods" className="profile-img" />
           <div className="brand-text">
             <h1 className="name">David Woods</h1>
             <div className="title-area">
